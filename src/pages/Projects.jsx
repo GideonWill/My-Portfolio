@@ -5,6 +5,18 @@ import CinematicHero from "../components/CinematicHero";
 
 const projects = [
   {
+    title: "FarmersHaus",
+    description:
+      "A fresh produce storefront connecting local farmers with customers through an easy-to-browse online experience.",
+    techStack: ["Web Development", "Responsive Design", "E-commerce"],
+    demoLink: "https://farmershausorg.vercel.app/",
+    image: "/images/farmershaus-cover.png",
+    color: "bg-emerald-50 dark:bg-emerald-900/20",
+    category: "Web Development",
+    featured: true,
+    hasLiveDemo: true,
+  },
+  {
     title: "Prive Ghana",
     description:
       "A live digital project for Prive Ghana. Visit the website to explore the complete experience.",

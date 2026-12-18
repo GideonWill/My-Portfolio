@@ -5,6 +5,15 @@ import HeroBackdrop from "../components/HeroBackdrop";
 
 const featuredProjects = [
   {
+    title: "FarmersHaus",
+    type: "E-commerce",
+    description:
+      "A fresh produce storefront connecting local farmers with customers through an easy-to-browse online experience.",
+    image: "/images/farmershaus-cover.png",
+    href: "https://farmershausorg.vercel.app/",
+    showVisitLink: true,
+  },
+  {
     title: "Prive Ghana",
     type: "Digital experience",
     description:
