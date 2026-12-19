@@ -34,6 +34,16 @@ const featuredProjects = [
     href: "/projects?category=Graphic%20Design",
   },
   {
+    title: "De Margo Company Profile",
+    type: "Editorial design",
+    description:
+      "A 20-page company profile showcasing De Margo’s services, achievements, and completed projects.",
+    image: "/images/demargo-profile-page-01.jpg",
+    imageFit: "contain",
+    imageBackground: "#f3eee6",
+    href: "/projects?category=Graphic%20Design",
+  },
+  {
     title: "ENA Ointing Ltd",
     type: "Web development",
     description:

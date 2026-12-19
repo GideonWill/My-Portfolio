@@ -64,7 +64,6 @@ const projects = [
       { src: "/images/prive-pharmacist-chat.jpg", alt: "Prive pharmacist chat campaign" },
       { src: "/images/prive-pharmacy-essentials.jpg", alt: "Prive pharmacy essentials delivery campaign" },
       { src: "/images/prive-licensed-pharmacies.jpg", alt: "Prive licensed pharmacy network campaign" },
-      { src: "/images/prive-safe-ghana-partners.jpg", alt: "Prive and Safe Ghana partner announcement" },
       { src: "/images/prive-learn-real-answers.jpg", alt: "Prive Learn real answers campaign" },
       { src: "/images/prive-safe-ghana-partner-announcement.jpg", alt: "Prive and Safe Ghana education partnership announcement" },
       { src: "/images/prive-discreet-delivery.jpg", alt: "Prive discreet delivery campaign" },
@@ -100,6 +99,67 @@ const projects = [
       { src: "/images/cop-citation-dcn-faith-awuah.png", alt: "Citation honoring DCN Faith Awuah" },
       { src: "/images/cop-citation-elder-clement-randy-brobbey.png", alt: "Citation honoring Elder Clement Randy Brobbey" },
       { src: "/images/cop-citation-mrs-rhoda-dotse.png", alt: "Citation honoring Mrs. Rhoda Dotse" },
+    ],
+  },
+  {
+    title: "De Margo Interior Contractors — Company Profile",
+    description:
+      "A 20-page editorial profile introducing De Margo’s services, milestones, project portfolio, awards, and locations.",
+    techStack: ["Editorial Design", "Publication Layout", "Canva"],
+    image: "/images/demargo-profile-page-01.jpg",
+    imageFit: "contain",
+    imageBackground: "#f3eee6",
+    color: "bg-gradient-to-br from-amber-50 to-stone-50 dark:from-amber-900/20 dark:to-stone-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+    client: "De Margo Interior Contractors",
+    role: "Editorial Designer",
+    year: "2026",
+    pageCount: 20,
+    pdfLink: "/documents/demargo-company-profile.pdf",
+    contribution:
+      "Designed the complete 20-page publication from A to Z, including the cover, editorial layouts, project features, awards, and contact pages.",
+    gallery: [
+      { src: "/images/demargo-profile-page-01.jpg", alt: "Cover of the De Margo company profile" },
+      { src: "/images/demargo-profile-page-03.jpg", alt: "About De Margo and its services" },
+      { src: "/images/demargo-profile-page-10.jpg", alt: "Selected institutional and residential projects" },
+      { src: "/images/demargo-profile-page-14.jpg", alt: "Interior design editorial feature" },
+      { src: "/images/demargo-profile-page-19.jpg", alt: "De Margo locations and contact page" },
+    ],
+  },
+  {
+    title: "De Margo Brand Awareness & Marketing",
+    description:
+      "A collection of social and promotional graphics for De Margo Interior Contractors, spanning service campaigns, seasonal messages, referrals, and community events.",
+    techStack: ["Brand Awareness", "Social Media Design", "Campaign Design"],
+    image: "/images/demargo-october-welcome.jpg",
+    imageFit: "contain",
+    imageBackground: "#fff4e8",
+    color: "bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-900/20 dark:to-amber-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+    client: "De Margo Interior Contractors",
+    role: "Graphic Designer",
+    year: "2026",
+    contribution:
+      "Created 14 branded social and campaign graphics covering services, customer referrals, seasonal content, community events, and breast-cancer-awareness outreach.",
+    gallery: [
+      { src: "/images/demargo-october-welcome.jpg", alt: "De Margo October welcome-month campaign" },
+      { src: "/images/demargo-breast-cancer-screening.jpg", alt: "De Margo breast cancer awareness screening announcement" },
+      { src: "/images/demargo-dm-away.jpg", alt: "De Margo direct-message inquiry campaign" },
+      { src: "/images/demargo-breast-cancer-promo.jpg", alt: "De Margo breast cancer awareness promotional mockup" },
+      { src: "/images/demargo-exercise-hangout.jpg", alt: "De Margo exercise and hangout event flyer" },
+      { src: "/images/demargo-monday-resilience.jpg", alt: "De Margo Monday resilient-spirit campaign" },
+      { src: "/images/demargo-monday-service.jpg", alt: "De Margo Monday service-awareness campaign" },
+      { src: "/images/demargo-monday-motivation.jpg", alt: "De Margo Monday motivation campaign" },
+      { src: "/images/demargo-hello-monday.jpg", alt: "De Margo Hello Monday promotional graphic" },
+      { src: "/images/demargo-december-welcome.jpg", alt: "De Margo December welcome greeting" },
+      { src: "/images/demargo-peduase-hiking.jpg", alt: "De Margo Peduase Lodge hiking event flyer" },
+      { src: "/images/demargo-after-sales-service.jpg", alt: "De Margo after-sales curtain service campaign" },
+      { src: "/images/demargo-referral-campaign.jpg", alt: "De Margo customer referral campaign" },
+      { src: "/images/demargo-we-are-active.jpg", alt: "De Margo interior services brand-awareness post" },
     ],
   },
   {
@@ -697,7 +757,9 @@ const ProjectCard = ({ project, index, onImageClick }) => {
       >
         {project.gallery?.length > 1 && (
           <span className="absolute left-3 top-3 z-10 rounded-full bg-slate-950/80 px-3 py-1.5 text-[11px] font-semibold text-white shadow-sm">
-            {project.gallery.length} designs
+            {project.pageCount
+              ? `${project.pageCount}-page profile`
+              : `${project.gallery.length} designs`}
           </span>
         )}
         {project.image ? (
@@ -792,6 +854,7 @@ const Projects = () => {
   const [startX, setStartX] = useState(0);
   const [currentCategoryIndex, setCurrentCategoryIndex] = useState(0);
   const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedGalleryImage, setSelectedGalleryImage] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [likedProjects, setLikedProjects] = useState(new Set());
 
@@ -799,15 +862,26 @@ const Projects = () => {
     window.scrollTo(0, 0);
   }, []);
 
+  useEffect(() => {
+    if (!selectedGalleryImage) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") setSelectedGalleryImage(null);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedGalleryImage]);
+
   // Modal functions
   const openModal = (project) => {
     setSelectedProject(project);
+    setSelectedGalleryImage(null);
     setIsModalOpen(true);
     document.body.style.overflow = 'hidden';
   };
 
   const closeModal = () => {
     setSelectedProject(null);
+    setSelectedGalleryImage(null);
     setIsModalOpen(false);
     document.body.style.overflow = 'unset';
   };
@@ -1044,7 +1118,7 @@ const Projects = () => {
                   {selectedProject.gallery?.length > 0 ? (
                     <div className="p-4 sm:p-6 md:p-8">
                       <h2 className="mb-4 text-xl font-bold text-gray-900 dark:text-white sm:text-2xl">
-                        Project Gallery
+                        {selectedProject.pageCount ? "Page Previews" : "Project Gallery"}
                       </h2>
                       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
                         {selectedProject.gallery.map((image) => (
@@ -1052,12 +1126,19 @@ const Projects = () => {
                             key={image.src}
                             className="overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-700"
                           >
-                            <img
-                              src={image.src}
-                              alt={image.alt}
-                              className="h-auto w-full object-contain"
-                              loading="lazy"
-                            />
+                            <button
+                              type="button"
+                              className="block w-full cursor-zoom-in focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-500"
+                              aria-label={`View ${image.alt} full size`}
+                              onClick={() => setSelectedGalleryImage(image)}
+                            >
+                              <img
+                                src={image.src}
+                                alt=""
+                                className="h-auto w-full object-contain"
+                                loading="lazy"
+                              />
+                            </button>
                             <figcaption className="px-3 py-2 text-sm text-gray-700 dark:text-gray-300">
                               {image.alt}
                             </figcaption>
@@ -1112,10 +1193,14 @@ const Projects = () => {
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 pt-4 sm:pt-6 border-t border-gray-200 dark:border-gray-700">
                     <div className="text-center">
                       <div className="text-lg sm:text-2xl font-bold text-gray-900 dark:text-white">
-                        {selectedProject.gallery?.length || 1}
+                        {selectedProject.pageCount || selectedProject.gallery?.length || 1}
                       </div>
                       <div className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">
-                        {selectedProject.gallery?.length ? "Designs" : "Project"}
+                        {selectedProject.pageCount
+                          ? "Pages"
+                          : selectedProject.gallery?.length
+                          ? "Designs"
+                          : "Project"}
                       </div>
                     </div>
                     <div className="text-center">
@@ -1213,6 +1298,17 @@ const Projects = () => {
                     Actions
                   </h3>
                   <div className="space-y-3">
+                    {selectedProject.pdfLink && (
+                      <a
+                        href={selectedProject.pdfLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full flex items-center justify-center space-x-2 px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors"
+                      >
+                        <FaExternalLinkAlt size={14} />
+                        <span>Open full profile (PDF)</span>
+                      </a>
+                    )}
                     {selectedProject.githubLink && (
                       <a
                         href={selectedProject.githubLink}
@@ -1299,6 +1395,39 @@ const Projects = () => {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      )}
+      {selectedGalleryImage && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/95 p-4"
+          onClick={() => setSelectedGalleryImage(null)}
+          role="presentation"
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={`Full-size preview: ${selectedGalleryImage.alt}`}
+            className="relative flex max-h-full max-w-full flex-col items-center"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setSelectedGalleryImage(null)}
+              className="absolute -right-2 -top-2 z-10 rounded-full bg-white p-2 text-slate-900 shadow-lg transition-colors hover:bg-slate-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 sm:right-0 sm:top-0"
+              aria-label="Close full-size image"
+              autoFocus
+            >
+              <FaTimes size={20} />
+            </button>
+            <img
+              src={selectedGalleryImage.src}
+              alt={selectedGalleryImage.alt}
+              className="max-h-[82vh] max-w-full rounded-lg object-contain"
+            />
+            <p className="mt-3 text-center text-sm text-white">
+              {selectedGalleryImage.alt}
+            </p>
           </div>
         </div>
       )}
