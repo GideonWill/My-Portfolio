@@ -43,10 +43,10 @@ const projects = [
   },
   // Graphic Design Projects
   {
-    title: "Prive × Safe Ghana — Education Partnership Campaign",
+    title: "Prive Ghana Campaign Design Collection",
     description:
-      "A co-branded campaign flyer announcing Prive’s education partnership with Safe Ghana, using a bold split-color layout and ribbon motif.",
-    techStack: ["Campaign Design", "Marketing Collateral", "Co-branding"],
+      "A coordinated collection of Prive campaign artwork spanning pharmacy services, discreet delivery, health education, and the Safe Ghana education partnership.",
+    techStack: ["Campaign Design", "Social Media Design", "Co-branding"],
     image: "/images/prive-safe-ghana-campaign.jpg",
     imageFit: "contain",
     imageBackground: "#8f0b49",
@@ -54,97 +54,53 @@ const projects = [
     category: "Graphic Design",
     featured: true,
     showPreview: false,
+    client: "Prive Ghana and Safe Ghana",
+    role: "Graphic Designer",
+    year: "Not specified",
+    contribution:
+      "Designed the submitted campaign artwork across pharmacy services, discreet delivery, health education, and the Prive–Safe Ghana partnership.",
+    gallery: [
+      { src: "/images/prive-safe-ghana-campaign.jpg", alt: "Prive and Safe Ghana education partnership campaign" },
+      { src: "/images/prive-pharmacist-chat.jpg", alt: "Prive pharmacist chat campaign" },
+      { src: "/images/prive-pharmacy-essentials.jpg", alt: "Prive pharmacy essentials delivery campaign" },
+      { src: "/images/prive-licensed-pharmacies.jpg", alt: "Prive licensed pharmacy network campaign" },
+      { src: "/images/prive-safe-ghana-partners.jpg", alt: "Prive and Safe Ghana partner announcement" },
+      { src: "/images/prive-learn-real-answers.jpg", alt: "Prive Learn real answers campaign" },
+      { src: "/images/prive-safe-ghana-partner-announcement.jpg", alt: "Prive and Safe Ghana education partnership announcement" },
+      { src: "/images/prive-discreet-delivery.jpg", alt: "Prive discreet delivery campaign" },
+    ],
   },
   {
-    title: "Prive Pharmacist Chat Campaign",
+    title: "The Church of Pentecost — Appreciation Citations",
     description:
-      "A social campaign promoting private conversations with a licensed pharmacist through Prive.",
-    techStack: ["Campaign Design", "Health Communication", "Marketing Collateral"],
-    image: "/images/prive-pharmacist-chat.jpg",
+      "A coordinated series of personalized appreciation citations recognizing the service and leadership of officers in the English Assembly, WHD, Kasoa Area.",
+    techStack: ["Citation Design", "Print Design", "Typography", "Personalized Collateral"],
+    image: "/images/cop-citation-elder-david-dotse.png",
     imageFit: "contain",
-    imageBackground: "#f2c8d8",
-    color: "bg-pink-50 dark:bg-pink-900/20",
+    imageBackground: "#f7f7f2",
+    color: "bg-gradient-to-br from-amber-50 to-green-50 dark:from-amber-900/20 dark:to-green-900/20",
     category: "Graphic Design",
     featured: true,
     showPreview: false,
-  },
-  {
-    title: "Prive Pharmacy Essentials",
-    description:
-      "A bold campaign graphic presenting convenient, discreet delivery of pharmacy essentials.",
-    techStack: ["Campaign Design", "Social Media Design", "Marketing Collateral"],
-    image: "/images/prive-pharmacy-essentials.jpg",
-    imageFit: "contain",
-    imageBackground: "#8f0b49",
-    color: "bg-fuchsia-50 dark:bg-fuchsia-900/20",
-    category: "Graphic Design",
-    featured: true,
-    showPreview: false,
-  },
-  {
-    title: "Prive Licensed Pharmacy Network",
-    description:
-      "An awareness campaign highlighting Prive’s commitment to working with licensed pharmacies.",
-    techStack: ["Campaign Design", "Health Communication", "Marketing Collateral"],
-    image: "/images/prive-licensed-pharmacies.jpg",
-    imageFit: "contain",
-    imageBackground: "#f2c8d8",
-    color: "bg-pink-50 dark:bg-pink-900/20",
-    category: "Graphic Design",
-    featured: true,
-    showPreview: false,
-  },
-  {
-    title: "Prive × Safe Ghana — Partner Announcement",
-    description:
-      "A campaign announcing the education partnership between Prive and Safe Ghana.",
-    techStack: ["Campaign Design", "Partnership Branding", "Marketing Collateral"],
-    image: "/images/prive-safe-ghana-partners.jpg",
-    imageFit: "contain",
-    imageBackground: "#f6ecd9",
-    color: "bg-amber-50 dark:bg-amber-900/20",
-    category: "Graphic Design",
-    featured: true,
-    showPreview: false,
-  },
-  {
-    title: "Prive Learn — Real Answers",
-    description:
-      "A bright campaign introducing Prive Learn’s plain-language health guides.",
-    techStack: ["Campaign Design", "Social Media Design", "Marketing Collateral"],
-    image: "/images/prive-learn-real-answers.jpg",
-    imageFit: "contain",
-    imageBackground: "#ffb900",
-    color: "bg-yellow-50 dark:bg-yellow-900/20",
-    category: "Graphic Design",
-    featured: true,
-    showPreview: false,
-  },
-  {
-    title: "Prive × Safe Ghana — Education Partnership",
-    description:
-      "A warm, co-branded announcement celebrating Prive and Safe Ghana’s education partnership.",
-    techStack: ["Campaign Design", "Partnership Branding", "Marketing Collateral"],
-    image: "/images/prive-safe-ghana-partner-announcement.jpg",
-    imageFit: "contain",
-    imageBackground: "#f6ecd9",
-    color: "bg-amber-50 dark:bg-amber-900/20",
-    category: "Graphic Design",
-    featured: true,
-    showPreview: false,
-  },
-  {
-    title: "Prive Discreet Delivery Campaign",
-    description:
-      "A campaign visual highlighting discreet, unmarked delivery for Prive customers.",
-    techStack: ["Campaign Design", "Social Media Design", "Marketing Collateral"],
-    image: "/images/prive-discreet-delivery.jpg",
-    imageFit: "contain",
-    imageBackground: "#8f0b49",
-    color: "bg-fuchsia-50 dark:bg-fuchsia-900/20",
-    category: "Graphic Design",
-    featured: true,
-    showPreview: false,
+    client: "The Church of Pentecost — English Assembly, WHD, Kasoa Area",
+    role: "Graphic Designer",
+    year: "Not specified",
+    contribution:
+      "Created a consistent citation layout and personalized each piece with the honoree’s name, portrait, role, and message of appreciation.",
+    gallery: [
+      { src: "/images/cop-citation-elder-david-dotse.png", alt: "Citation honoring Elder David Dotse" },
+      { src: "/images/cop-citation-dcns-jessica-appiah.png", alt: "Citation honoring DCNS Jessica Appiah" },
+      { src: "/images/cop-citation-elder-lewis-ogunu.png", alt: "Citation honoring Elder Lewis Ogunu" },
+      { src: "/images/cop-citation-elder-edmund-afoakwah.png", alt: "Citation honoring Elder Edmund Afoakwah" },
+      { src: "/images/cop-citation-elder-joshua-kpogo.png", alt: "Citation honoring Elder Joshua Kpogo" },
+      { src: "/images/cop-citation-dcns-rita-kpogo.png", alt: "Citation honoring DCNS Rita Kpogo" },
+      { src: "/images/cop-citation-elder-emmanuel-kpogo.png", alt: "Citation honoring Elder Emmanuel Kpogo" },
+      { src: "/images/cop-citation-dcns-rachael-kpogo.png", alt: "Citation honoring DCNS Rachael Kpogo" },
+      { src: "/images/cop-citation-elder-isaac-osae.png", alt: "Citation honoring Elder Isaac Osae" },
+      { src: "/images/cop-citation-dcn-faith-awuah.png", alt: "Citation honoring DCN Faith Awuah" },
+      { src: "/images/cop-citation-elder-clement-randy-brobbey.png", alt: "Citation honoring Elder Clement Randy Brobbey" },
+      { src: "/images/cop-citation-mrs-rhoda-dotse.png", alt: "Citation honoring Mrs. Rhoda Dotse" },
+    ],
   },
   {
     title: "Goldbites Cakes Flyer",
@@ -739,6 +695,11 @@ const ProjectCard = ({ project, index, onImageClick }) => {
         className={`projects-card-image relative overflow-hidden bg-slate-100 touch-target dark:bg-gray-700 ${project.image ? "cursor-pointer" : ""}`}
         onClick={() => project.image && onImageClick && onImageClick(project)}
       >
+        {project.gallery?.length > 1 && (
+          <span className="absolute left-3 top-3 z-10 rounded-full bg-slate-950/80 px-3 py-1.5 text-[11px] font-semibold text-white shadow-sm">
+            {project.gallery.length} designs
+          </span>
+        )}
         {project.image ? (
           <img
             src={project.image}
@@ -1080,26 +1041,52 @@ const Projects = () => {
               {/* Main Image/Content Area */}
               <div className="lg:col-span-2">
                 <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden">
-                  <div className="projects-modal-image-frame bg-gray-100 dark:bg-gray-700 flex items-center justify-center p-4 sm:p-6 md:p-8">
-                    {selectedProject.image ? (
-                      <img
-                        src={selectedProject.image}
-                        alt={selectedProject.title}
-                        className="max-h-full max-w-full object-contain"
-                        onError={(e) => {
-                          e.target.src = "/images/front book cover.jpg";
-                          e.target.alt = "Design placeholder";
-                        }}
-                      />
-                    ) : (
-                      <div className="portfolio-project-image-brand flex h-full w-full">
-                        <span className="portfolio-project-brand">
-                          <strong>PRIVE</strong>
-                          <span>GHANA / DIGITAL EXPERIENCE</span>
-                        </span>
+                  {selectedProject.gallery?.length > 0 ? (
+                    <div className="p-4 sm:p-6 md:p-8">
+                      <h2 className="mb-4 text-xl font-bold text-gray-900 dark:text-white sm:text-2xl">
+                        Project Gallery
+                      </h2>
+                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
+                        {selectedProject.gallery.map((image) => (
+                          <figure
+                            key={image.src}
+                            className="overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-700"
+                          >
+                            <img
+                              src={image.src}
+                              alt={image.alt}
+                              className="h-auto w-full object-contain"
+                              loading="lazy"
+                            />
+                            <figcaption className="px-3 py-2 text-sm text-gray-700 dark:text-gray-300">
+                              {image.alt}
+                            </figcaption>
+                          </figure>
+                        ))}
                       </div>
-                    )}
-                  </div>
+                    </div>
+                  ) : (
+                    <div className="projects-modal-image-frame bg-gray-100 dark:bg-gray-700 flex items-center justify-center p-4 sm:p-6 md:p-8">
+                      {selectedProject.image ? (
+                        <img
+                          src={selectedProject.image}
+                          alt={selectedProject.title}
+                          className="max-h-full max-w-full object-contain"
+                          onError={(e) => {
+                            e.target.src = "/images/front book cover.jpg";
+                            e.target.alt = "Design placeholder";
+                          }}
+                        />
+                      ) : (
+                        <div className="portfolio-project-image-brand flex h-full w-full">
+                          <span className="portfolio-project-brand">
+                            <strong>PRIVE</strong>
+                            <span>GHANA / DIGITAL EXPERIENCE</span>
+                          </span>
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 {/* Project Description */}
@@ -1110,12 +1097,26 @@ const Projects = () => {
                   <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300 leading-relaxed mb-4 sm:mb-6">
                     {selectedProject.description}
                   </p>
+                  {selectedProject.contribution && (
+                    <div className="mb-4 sm:mb-6">
+                      <h3 className="mb-2 text-base font-semibold text-gray-900 dark:text-white">
+                        My Contribution
+                      </h3>
+                      <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300 leading-relaxed">
+                        {selectedProject.contribution}
+                      </p>
+                    </div>
+                  )}
 
                   {/* Project Stats */}
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 pt-4 sm:pt-6 border-t border-gray-200 dark:border-gray-700">
                     <div className="text-center">
-                      <div className="text-lg sm:text-2xl font-bold text-gray-900 dark:text-white">1</div>
-                      <div className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">Project</div>
+                      <div className="text-lg sm:text-2xl font-bold text-gray-900 dark:text-white">
+                        {selectedProject.gallery?.length || 1}
+                      </div>
+                      <div className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">
+                        {selectedProject.gallery?.length ? "Designs" : "Project"}
+                      </div>
                     </div>
                     <div className="text-center">
                       <div className="text-lg sm:text-2xl font-bold text-gray-900 dark:text-white">
@@ -1124,7 +1125,9 @@ const Projects = () => {
                       <div className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">Technologies</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-lg sm:text-2xl font-bold text-gray-900 dark:text-white">2024</div>
+                      <div className="text-lg sm:text-2xl font-bold text-gray-900 dark:text-white">
+                        {selectedProject.year || "2024"}
+                      </div>
                       <div className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">Year</div>
                     </div>
                     <div className="text-center">
@@ -1164,12 +1167,25 @@ const Projects = () => {
 
                     <div>
                       <label className="text-sm font-medium text-gray-500 dark:text-gray-400">Client</label>
-                      <p className="mt-1 text-sm text-gray-900 dark:text-white">Portfolio Showcase</p>
+                      <p className="mt-1 text-sm text-gray-900 dark:text-white">
+                        {selectedProject.client || "Portfolio Showcase"}
+                      </p>
                     </div>
+
+                    {selectedProject.role && (
+                      <div>
+                        <label className="text-sm font-medium text-gray-500 dark:text-gray-400">Role</label>
+                        <p className="mt-1 text-sm text-gray-900 dark:text-white">
+                          {selectedProject.role}
+                        </p>
+                      </div>
+                    )}
 
                     <div>
                       <label className="text-sm font-medium text-gray-500 dark:text-gray-400">Year</label>
-                      <p className="mt-1 text-sm text-gray-900 dark:text-white">2024</p>
+                      <p className="mt-1 text-sm text-gray-900 dark:text-white">
+                        {selectedProject.year || "2024"}
+                      </p>
                     </div>
                   </div>
                 </div>
