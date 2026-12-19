@@ -24,6 +24,16 @@ const featuredProjects = [
     showVisitLink: true,
   },
   {
+    title: "Prive × Safe Ghana Campaign",
+    type: "Marketing campaign",
+    description:
+      "A co-branded education partnership flyer bringing Prive and Safe Ghana together in a bold, celebratory campaign.",
+    image: "/images/prive-safe-ghana-campaign.jpg",
+    imageFit: "contain",
+    imageBackground: "#8f0b49",
+    href: "/projects?category=Graphic%20Design",
+  },
+  {
     title: "ENA Ointing Ltd",
     type: "Web development",
     description:
@@ -71,7 +81,6 @@ const capabilities = [
   "JavaScript",
   "Node.js",
   "PHP",
-  "C#",
 ];
 
 const reveal = {

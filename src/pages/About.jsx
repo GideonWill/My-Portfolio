@@ -7,6 +7,8 @@ import {
   DocumentTextIcon,
   PaintBrushIcon,
   DevicePhoneMobileIcon,
+  PhotoIcon,
+  SparklesIcon,
 } from "@heroicons/react/24/outline";
 import CinematicHero from "../components/CinematicHero";
 
@@ -31,8 +33,8 @@ const About = () => {
       bgColor: "bg-cyan-50 dark:bg-cyan-900/20",
     },
     {
-      name: "PHP & C#",
-      description: "Developing robust backend systems and applications",
+      name: "PHP Development",
+      description: "Building server-side features and data-driven web applications",
       icon: ServerIcon,
       bgColor: "bg-purple-50 dark:bg-purple-900/20",
     },
@@ -53,6 +55,24 @@ const About = () => {
       description: "Ensuring optimal experiences across all devices",
       icon: DevicePhoneMobileIcon,
       bgColor: "bg-green-50 dark:bg-green-900/20",
+    },
+    {
+      name: "Adobe Photoshop",
+      description: "Creating polished campaign artwork, photo compositions, and marketing graphics",
+      icon: PhotoIcon,
+      bgColor: "bg-indigo-50 dark:bg-indigo-900/20",
+    },
+    {
+      name: "Canva",
+      description: "Designing on-brand marketing flyers and social content with clear, consistent layouts",
+      icon: PaintBrushIcon,
+      bgColor: "bg-teal-50 dark:bg-teal-900/20",
+    },
+    {
+      name: "Google Flow AI & ChatGPT",
+      description: "Exploring visual concepts and creating stunning marketing flyers with AI tools",
+      icon: SparklesIcon,
+      bgColor: "bg-pink-50 dark:bg-pink-900/20",
     },
   ];
 

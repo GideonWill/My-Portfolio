@@ -14,8 +14,8 @@ const intents = [
   },
   {
     id: "skills",
-    phrases: ["skills", "tech stack", "technologies", "tools", "programming languages", "what can you build", "design software", "react", "javascript", "php", "figma", "html css", "html/css", "mobile first", "ui ux design", "ui/ux design"],
-    text: "Gideon's expertise includes UI/UX and mobile-first design, React, JavaScript, HTML/CSS, PHP, and C#. His project work also shows graphic design and brand work.",
+    phrases: ["skills", "tech stack", "technologies", "tools", "programming languages", "what can you build", "design software", "photoshop", "canva", "google flow", "flow ai", "chatgpt", "chat gpt", "ai tools", "react", "javascript", "php", "figma", "html css", "html/css", "mobile first", "ui ux design", "ui/ux design"],
+    text: "Gideon's expertise includes UI/UX and mobile-first design, React, JavaScript, HTML/CSS, PHP, Adobe Photoshop, and Canva. He also uses Google Flow AI and ChatGPT to explore concepts and create marketing flyers. His project work includes graphic design and branding.",
     path: "/about",
     linkText: "Explore his expertise",
   },

@@ -43,6 +43,110 @@ const projects = [
   },
   // Graphic Design Projects
   {
+    title: "Prive × Safe Ghana — Education Partnership Campaign",
+    description:
+      "A co-branded campaign flyer announcing Prive’s education partnership with Safe Ghana, using a bold split-color layout and ribbon motif.",
+    techStack: ["Campaign Design", "Marketing Collateral", "Co-branding"],
+    image: "/images/prive-safe-ghana-campaign.jpg",
+    imageFit: "contain",
+    imageBackground: "#8f0b49",
+    color: "bg-gradient-to-br from-pink-50 to-sky-50 dark:from-pink-900/20 dark:to-sky-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive Pharmacist Chat Campaign",
+    description:
+      "A social campaign promoting private conversations with a licensed pharmacist through Prive.",
+    techStack: ["Campaign Design", "Health Communication", "Marketing Collateral"],
+    image: "/images/prive-pharmacist-chat.jpg",
+    imageFit: "contain",
+    imageBackground: "#f2c8d8",
+    color: "bg-pink-50 dark:bg-pink-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive Pharmacy Essentials",
+    description:
+      "A bold campaign graphic presenting convenient, discreet delivery of pharmacy essentials.",
+    techStack: ["Campaign Design", "Social Media Design", "Marketing Collateral"],
+    image: "/images/prive-pharmacy-essentials.jpg",
+    imageFit: "contain",
+    imageBackground: "#8f0b49",
+    color: "bg-fuchsia-50 dark:bg-fuchsia-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive Licensed Pharmacy Network",
+    description:
+      "An awareness campaign highlighting Prive’s commitment to working with licensed pharmacies.",
+    techStack: ["Campaign Design", "Health Communication", "Marketing Collateral"],
+    image: "/images/prive-licensed-pharmacies.jpg",
+    imageFit: "contain",
+    imageBackground: "#f2c8d8",
+    color: "bg-pink-50 dark:bg-pink-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive × Safe Ghana — Partner Announcement",
+    description:
+      "A campaign announcing the education partnership between Prive and Safe Ghana.",
+    techStack: ["Campaign Design", "Partnership Branding", "Marketing Collateral"],
+    image: "/images/prive-safe-ghana-partners.jpg",
+    imageFit: "contain",
+    imageBackground: "#f6ecd9",
+    color: "bg-amber-50 dark:bg-amber-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive Learn — Real Answers",
+    description:
+      "A bright campaign introducing Prive Learn’s plain-language health guides.",
+    techStack: ["Campaign Design", "Social Media Design", "Marketing Collateral"],
+    image: "/images/prive-learn-real-answers.jpg",
+    imageFit: "contain",
+    imageBackground: "#ffb900",
+    color: "bg-yellow-50 dark:bg-yellow-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive × Safe Ghana — Education Partnership",
+    description:
+      "A warm, co-branded announcement celebrating Prive and Safe Ghana’s education partnership.",
+    techStack: ["Campaign Design", "Partnership Branding", "Marketing Collateral"],
+    image: "/images/prive-safe-ghana-partner-announcement.jpg",
+    imageFit: "contain",
+    imageBackground: "#f6ecd9",
+    color: "bg-amber-50 dark:bg-amber-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
+    title: "Prive Discreet Delivery Campaign",
+    description:
+      "A campaign visual highlighting discreet, unmarked delivery for Prive customers.",
+    techStack: ["Campaign Design", "Social Media Design", "Marketing Collateral"],
+    image: "/images/prive-discreet-delivery.jpg",
+    imageFit: "contain",
+    imageBackground: "#8f0b49",
+    color: "bg-fuchsia-50 dark:bg-fuchsia-900/20",
+    category: "Graphic Design",
+    featured: true,
+    showPreview: false,
+  },
+  {
     title: "Goldbites Cakes Flyer",
     description:
       "Professional flyer design for Goldbites Cakes showcasing their delicious cake offerings with modern typography and clean layout.",
@@ -716,7 +820,10 @@ const visibleProjects = projects.filter((p) => !p.hidden);
 
 const Projects = () => {
   const filters = ["Web Development", "UI Design", "Graphic Design", "Logo Design"];
-  const [filter, setFilter] = useState("Web Development");
+  const [filter, setFilter] = useState(() => {
+    const requestedFilter = new URLSearchParams(window.location.search).get("category");
+    return filters.includes(requestedFilter) ? requestedFilter : "Web Development";
+  });
   const filteredProjects = visibleProjects.filter(
     (project) => project.category === filter
   );
